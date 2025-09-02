@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily Tasks - Daftar Kegiatan Harian</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <i class="fas fa-tasks header-icon"></i>
+                <h1 class="header-title">Daily Tasks</h1>
+                <p class="header-subtitle">Kelola kegiatan harian Anda dengan mudah😉</p>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <div class="input-section">
+                <div class="input-container">
+                    <input 
+                        type="text" 
+                        id="taskInput" 
+                        placeholder="Tambahkan kegiatan baru..." 
+                        class="task-input"
+                    >
+                    <button id="addTaskBtn" class="add-btn">
+                        <i class="fas fa-plus"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="tasks-section">
+                <div class="tasks-header">
+                    <h2>Daftar Kegiatan</h2>
+                    <span id="taskCount" class="task-count">0 kegiatan</span>
+                </div>
+                
+                <div id="tasksList" class="tasks-list">
+                    <!-- Tasks will be added here dynamically -->
+                </div>
+
+                <div id="emptyState" class="empty-state">
+                    <i class="fas fa-clipboard-list empty-icon"></i>
+                    <h3>Belum ada kegiatan</h3>
+                    <p>Tambahkan kegiatan pertama Anda untuk memulai hari!</p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2025 Daily Tasks. Kelola waktu dengan lebih baik.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
